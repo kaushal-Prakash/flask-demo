@@ -3,12 +3,19 @@ from flask import Flask, request
 app = Flask(__name__)
 
 @app.route("/", methods=["GET"])
-def home():
+def index_page():
     return '''
-        <form action="/greet" method="post">
-            <input type="text" name="username" placeholder="Enter your name" required>
-            <button type="submit">Submit</button>
-        </form>
+    <html>
+        <head>
+            <link rel="stylesheet" type="text/css" href="/static/style.css">
+        </head>
+        <body>
+            <form action="/greet" method="post">
+                <input type="text" name="username" placeholder="Enter your name" required>
+                <button type="submit">Submit</button>
+            </form>
+        </body>
+    </html>
     '''
 
 @app.route("/greet", methods=["POST"])
