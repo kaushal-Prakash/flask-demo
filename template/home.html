@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Welcome to the Home Page</h1>
+    <form method="POST" action="/greet">
+        <input type="text" name="username" placeholder="Enter your name">
+        <button type="submit">Greet Me</button>
+    </form>
+</body>
+</html>
